@@ -1,0 +1,24 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mapari Gurukul International School crest">
+  <defs>
+    <linearGradient id="crestNavy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d3563"/>
+      <stop offset="1" stop-color="#0b1c38"/>
+    </linearGradient>
+    <linearGradient id="crestGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3d894"/>
+      <stop offset="0.5" stop-color="#d4af37"/>
+      <stop offset="1" stop-color="#b8860b"/>
+    </linearGradient>
+  </defs>
+  <!-- Shield -->
+  <path d="M60 6 L104 20 V60 C104 88 84 106 60 116 C36 106 16 88 16 60 V20 Z" fill="url(#crestNavy)" stroke="url(#crestGold)" stroke-width="3"/>
+  <path d="M60 14 L97 25 V60 C97 84 80 99 60 108 C40 99 23 84 23 60 V25 Z" fill="none" stroke="#d4af37" stroke-width="1" opacity="0.5"/>
+  <!-- Open book -->
+  <path d="M34 70 C44 64 54 64 60 68 C66 64 76 64 86 70 L86 78 C76 72 66 72 60 76 C54 72 44 72 34 78 Z" fill="url(#crestGold)"/>
+  <path d="M60 68 V76" stroke="#0b1c38" stroke-width="1.4"/>
+  <!-- Flame of knowledge -->
+  <path d="M60 30 C66 38 66 46 60 52 C54 46 54 38 60 30 Z" fill="url(#crestGold)"/>
+  <circle cx="60" cy="58" r="2.6" fill="#f3d894"/>
+  <!-- Monogram -->
+  <text x="60" y="98" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#f3d894" text-anchor="middle" letter-spacing="2">MGIS</text>
+</svg>
